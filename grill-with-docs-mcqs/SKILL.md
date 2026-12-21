@@ -11,4 +11,4 @@ This Skill is a modified version of the original "Grill with Docs" Skill that pr
 Call the Skill tool twice, for "grilling" and "domain-modeling".
 
 ## Grilling Questions Format
-Ignore "grilling" questions original format and always present them as multiple choice questions. Each question should have a set of real and plausible options, including a recommended answer clearly indicated.
+Ignore "grilling" questions original format and ALWAYS present them as multiple choice questions. Each question should have a set of real and plausible options, including a recommended answer clearly indicated.
