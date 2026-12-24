@@ -1,4 +1,4 @@
-# changelog-from-commits
+# changelog-it
 
 Turn git commits into release notes users actually read. No raw log dumps.
 

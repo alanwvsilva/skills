@@ -1,9 +1,9 @@
 ---
-name: changelog-from-commits
+name: changelog-it
 description: Generates clean, user-focused release notes and CHANGELOG.md entries from git commits or PR diffs. Use when preparing a release, tagging a version, summarizing commits between refs, or updating CHANGELOG.md without dumping raw git logs.
 ---
 
-# Changelog from Commits
+# Changelog It
 
 Transform raw git history into structured, human-readable release notes focused on **user and integrator impact** rather than internal commit noise.
 
